@@ -1,0 +1,26 @@
+Employee_ID,Name,Age,Gender,Department,Salary,Joining_Date,Email,City
+101,John Smith,28,Male,IT,55000,2024-01-15,john.smith@email.com,New York
+102,Alice Johnson,31,Female,HR,52000,15/02/2024,alice@email.com,Chicago
+103,Bob Williams,,Male,Finance,61000,2024/03/10,bob@email,Los Angeles
+104,Emma Brown,25,F,IT,58000,2024-04-05,emma@email.com,Houston
+105,David Miller,200,Male,Sales,45000,05-05-2024,david@email.com,Phoenix
+106,Sophia Davis,29,Female,,64000,2024-06-12,sophia@email.com,Seattle
+107,Chris Wilson,27,male,IT,,2024-07-08,chris@email.com,Miami
+108,Olivia Moore,30,FEMALE,Marketing,57000,2024/08/15,olivia@email.com,Boston
+109,Liam Taylor,-5,Male,Finance,62000,2024-09-01,liam@email.com,Dallas
+110,Ava Anderson,26,Female,HR,53000,01/10/2024,ava@email.com,Chicago
+111, Noah Thomas ,32,Male,IT,67000,2024-11-11,noah@email.com,New York
+112,Mia Jackson,29,Female,Sales,48000,2024-12-01,mia@email.com,
+113,Ethan White,31,M,Finance,61000,2024-01-20,ethan@email.com,Denver
+114,Isabella Harris,28,Female,IT,56000,2024/02/25,isabella@email.com,Seattle
+115,James Martin,,Male,HR,51000,2024-03-30,james@email.com,Phoenix
+116,Charlotte Thompson,27,Female,Marketing,59000,30-04-2024,charlotte@email,Miami
+117,Benjamin Garcia,35,Male,Finance,72000,2024-05-18,ben@email.com,Houston
+118,Amelia Martinez,29,Female,Sales,47000,2024-06-20,amelia@email.com,Dallas
+119,Lucas Robinson,31,male,IT,65000,2024-07-25,lucas@email.com,New York
+120,Evelyn Clark,28,Female,HR,,2024-08-30,evelyn@email.com,Chicago
+121,John Smith,28,Male,IT,55000,2024-01-15,john.smith@email.com,New York
+122,Henry Lewis,abc,Male,Finance,60000,2024-09-10,henry@email.com,Boston
+123,Harper Lee,24,Female,Marketing,54000,2024-10-05,harper@email.com,Seattle
+124,Alexander Walker,33,Male,IT,69000,2024-11-15,alex@email.com,Miami
+125,Ella Hall,26,Female,Sales,46000,2024-12-20,ella@email.com,Los Angeles

@@ -18,3 +18,4 @@ print()
 print(a[:,:1])
 
 print(b.shape)
+
