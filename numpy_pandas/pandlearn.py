@@ -3,18 +3,18 @@ import pandas as pd
 #print(pd.__version__)
 
 
-# data= [10, 20, 30, 40, 50]
-# data2= ["A","B","C","D","E"]
+data= [10, 20, 30, 40, 50]
+data2= ["A","B","C","D","E"]
 
-# series = pd.Series(data)
-# series = pd.Series(data,index=["a","b","c","d","e"])
+series = pd.Series(data)
+series = pd.Series(data,index=["a","b","c","d","e"])
 
-# series2 = pd.Series(data2)
+series2 = pd.Series(data2)
 
-# print(series)
-# print(series2)
+print(series)
+print(series2)
 
-# print(series.loc["a"])
+print(series.loc["a"])
 
 
 calories = {"day1": 420, "day2": 380, "day3": 390}

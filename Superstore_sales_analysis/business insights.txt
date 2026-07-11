@@ -1,0 +1,12 @@
+In this project, I analyzed the Sample Superstore dataset using Python. I started
+by cleaning the data, checking for missing values and duplicate records, 
+and understanding the dataset using basic statistics.
+
+I then performed Exploratory Data Analysis (EDA) to study sales, profit,
+discounts, and quantity using different charts such as histograms, box plots,
+bar charts, and a correlation heatmap. I also used groupby() to find the top
+revenue-generating sub-categories in each region. To make the analysis morezuseful, I created a new feature called Revenue per Item.
+
+This project helped me practice working with real-world data and improve
+my skills in data cleaning, data visualization, and business analysis using
+Pandas and Seaborn.
