@@ -1,3 +1,12 @@
 classification/creditcard.csv
 venv/**/*
 IBM exercises/**/*
+**/aircraft_damage_dataset_v1/**/*
+Deep learning -Keras & Tensorflow/sample_data/**/*
+**/fruits-360-original-size/
+**/o-vs-r-split
+
+
+
+#1 Capstone Projects/Fruit Classification Transfer Learning/fruits-360-original-size/**/*
+#git rm -r --cached --ignore-unmatch "1 Capstone Projects/Fruit Classification Transfer Learning/fruits-360-original-size"
